@@ -20,6 +20,9 @@ They are evaluated on hypervolume, IGD, evaluations to first (believable) failur
 | `SBSE_ad_allocation_demo.ipynb` | A shorter demo of the same pipeline. |
 | `results_superbowl_DEMO_real.pkl` | Cached results from a demo run, calibrated on real data. |
 
+
+<img width="480" height="296" alt="gif (1)" src="https://github.com/user-attachments/assets/a979ff35-751e-4807-8b54-8fd03c93bc0e" />
+
 [Super Bowl ad visualization](viz/demo.gif) 
 
 ## Data sources

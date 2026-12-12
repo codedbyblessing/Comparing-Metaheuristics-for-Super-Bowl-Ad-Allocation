@@ -1,0 +1,2328 @@
+{
+ "price30": [
+  7.0,
+  10.0
+ ],
+ "scenarios": [
+  {
+   "name": "Close game",
+   "blurb": "A tight game: viewers stay all night and the 4th quarter peaks.",
+   "margins": [
+    3.0,
+    7.0,
+    4.0,
+    3.0
+   ],
+   "overtime": false,
+   "pods": [
+    {
+     "quarter": 0,
+     "audience": 120.33,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 115.29,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 124.65,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 128.37,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 129.52,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 117.6,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 128.53,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 126.18,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 125.46,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 135.91,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 135.87,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 136.07,
+     "capacity": 120
+    }
+   ],
+   "advertisers": [
+    {
+     "id": 0,
+     "category": "streaming",
+     "length": 30,
+     "price": 9.33,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 1,
+     "category": "soda",
+     "length": 30,
+     "price": 7.02,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 2,
+     "category": "snacks",
+     "length": 30,
+     "price": 7.91,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 3,
+     "category": "soda",
+     "length": 30,
+     "price": 8.51,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 4,
+     "category": "telecom",
+     "length": 60,
+     "price": 17.73,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 5,
+     "category": "auto",
+     "length": 30,
+     "price": 8.84,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 6,
+     "category": "auto",
+     "length": 60,
+     "price": 16.8,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 7,
+     "category": "streaming",
+     "length": 30,
+     "price": 8.49,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 8,
+     "category": "auto",
+     "length": 30,
+     "price": 9.08,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 9,
+     "category": "auto",
+     "length": 30,
+     "price": 9.49,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 10,
+     "category": "soda",
+     "length": 30,
+     "price": 8.53,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 11,
+     "category": "streaming",
+     "length": 30,
+     "price": 7.27,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 12,
+     "category": "insurance",
+     "length": 30,
+     "price": 8.08,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 13,
+     "category": "auto",
+     "length": 30,
+     "price": 7.97,
+     "n_spots": 1,
+     "guaranteed": true,
+     "guarantee": 113.2,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 14,
+     "category": "snacks",
+     "length": 30,
+     "price": 9.94,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 15,
+     "category": "auto",
+     "length": 30,
+     "price": 9.03,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 16,
+     "category": "auto",
+     "length": 30,
+     "price": 8.21,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 17,
+     "category": "telecom",
+     "length": 30,
+     "price": 9.02,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 18,
+     "category": "snacks",
+     "length": 30,
+     "price": 9.61,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 6,
+     "last_pod": 11
+    }
+   ],
+   "plans": {
+    "greedy": {
+     "spots": [
+      {
+       "adv": 11,
+       "pod": 0
+      },
+      {
+       "adv": 16,
+       "pod": 0
+      },
+      {
+       "adv": 11,
+       "pod": 1
+      },
+      {
+       "adv": 15,
+       "pod": 1
+      },
+      {
+       "adv": 7,
+       "pod": 2
+      },
+      {
+       "adv": 12,
+       "pod": 2
+      },
+      {
+       "adv": 16,
+       "pod": 2
+      },
+      {
+       "adv": 4,
+       "pod": 3
+      },
+      {
+       "adv": 8,
+       "pod": 3
+      },
+      {
+       "adv": 10,
+       "pod": 3
+      },
+      {
+       "adv": 0,
+       "pod": 4
+      },
+      {
+       "adv": 4,
+       "pod": 4
+      },
+      {
+       "adv": 8,
+       "pod": 4
+      },
+      {
+       "adv": 11,
+       "pod": 5
+      },
+      {
+       "adv": 13,
+       "pod": 5
+      },
+      {
+       "adv": 0,
+       "pod": 6
+      },
+      {
+       "adv": 8,
+       "pod": 6
+      },
+      {
+       "adv": 10,
+       "pod": 6
+      },
+      {
+       "adv": 18,
+       "pod": 6
+      },
+      {
+       "adv": 2,
+       "pod": 7
+      },
+      {
+       "adv": 5,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 7
+      },
+      {
+       "adv": 12,
+       "pod": 7
+      },
+      {
+       "adv": 1,
+       "pod": 8
+      },
+      {
+       "adv": 5,
+       "pod": 8
+      },
+      {
+       "adv": 7,
+       "pod": 8
+      },
+      {
+       "adv": 12,
+       "pod": 8
+      },
+      {
+       "adv": 3,
+       "pod": 9
+      },
+      {
+       "adv": 9,
+       "pod": 9
+      },
+      {
+       "adv": 14,
+       "pod": 9
+      },
+      {
+       "adv": 17,
+       "pod": 9
+      },
+      {
+       "adv": 0,
+       "pod": 10
+      },
+      {
+       "adv": 3,
+       "pod": 10
+      },
+      {
+       "adv": 9,
+       "pod": 10
+      },
+      {
+       "adv": 18,
+       "pod": 10
+      },
+      {
+       "adv": 3,
+       "pod": 11
+      },
+      {
+       "adv": 9,
+       "pod": 11
+      },
+      {
+       "adv": 14,
+       "pod": 11
+      },
+      {
+       "adv": 17,
+       "pod": 11
+      }
+     ],
+     "gross": 356.44,
+     "makegood": 0.0,
+     "net": 356.44,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.0
+    },
+    "cpsat": {
+     "spots": [
+      {
+       "adv": 4,
+       "pod": 0
+      },
+      {
+       "adv": 7,
+       "pod": 0
+      },
+      {
+       "adv": 9,
+       "pod": 0
+      },
+      {
+       "adv": 4,
+       "pod": 1
+      },
+      {
+       "adv": 9,
+       "pod": 1
+      },
+      {
+       "adv": 11,
+       "pod": 1
+      },
+      {
+       "adv": 5,
+       "pod": 2
+      },
+      {
+       "adv": 10,
+       "pod": 2
+      },
+      {
+       "adv": 11,
+       "pod": 2
+      },
+      {
+       "adv": 14,
+       "pod": 2
+      },
+      {
+       "adv": 2,
+       "pod": 3
+      },
+      {
+       "adv": 12,
+       "pod": 3
+      },
+      {
+       "adv": 16,
+       "pod": 3
+      },
+      {
+       "adv": 0,
+       "pod": 4
+      },
+      {
+       "adv": 5,
+       "pod": 4
+      },
+      {
+       "adv": 17,
+       "pod": 4
+      },
+      {
+       "adv": 3,
+       "pod": 5
+      },
+      {
+       "adv": 11,
+       "pod": 5
+      },
+      {
+       "adv": 12,
+       "pod": 5
+      },
+      {
+       "adv": 13,
+       "pod": 5
+      },
+      {
+       "adv": 3,
+       "pod": 6
+      },
+      {
+       "adv": 9,
+       "pod": 6
+      },
+      {
+       "adv": 14,
+       "pod": 6
+      },
+      {
+       "adv": 0,
+       "pod": 7
+      },
+      {
+       "adv": 3,
+       "pod": 7
+      },
+      {
+       "adv": 8,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 8
+      },
+      {
+       "adv": 8,
+       "pod": 8
+      },
+      {
+       "adv": 18,
+       "pod": 8
+      },
+      {
+       "adv": 0,
+       "pod": 9
+      },
+      {
+       "adv": 8,
+       "pod": 9
+      },
+      {
+       "adv": 18,
+       "pod": 9
+      },
+      {
+       "adv": 7,
+       "pod": 10
+      },
+      {
+       "adv": 10,
+       "pod": 10
+      },
+      {
+       "adv": 12,
+       "pod": 10
+      },
+      {
+       "adv": 16,
+       "pod": 10
+      },
+      {
+       "adv": 1,
+       "pod": 11
+      },
+      {
+       "adv": 6,
+       "pod": 11
+      },
+      {
+       "adv": 17,
+       "pod": 11
+      }
+     ],
+     "gross": 364.2,
+     "makegood": 0.0,
+     "net": 364.2,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.0
+    },
+    "optimum": {
+     "spots": [
+      {
+       "adv": 0,
+       "pod": 0
+      },
+      {
+       "adv": 13,
+       "pod": 0
+      },
+      {
+       "adv": 6,
+       "pod": 1
+      },
+      {
+       "adv": 7,
+       "pod": 1
+      },
+      {
+       "adv": 17,
+       "pod": 1
+      },
+      {
+       "adv": 0,
+       "pod": 2
+      },
+      {
+       "adv": 6,
+       "pod": 2
+      },
+      {
+       "adv": 14,
+       "pod": 2
+      },
+      {
+       "adv": 3,
+       "pod": 3
+      },
+      {
+       "adv": 11,
+       "pod": 3
+      },
+      {
+       "adv": 16,
+       "pod": 3
+      },
+      {
+       "adv": 1,
+       "pod": 4
+      },
+      {
+       "adv": 4,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 5
+      },
+      {
+       "adv": 10,
+       "pod": 5
+      },
+      {
+       "adv": 11,
+       "pod": 5
+      },
+      {
+       "adv": 12,
+       "pod": 5
+      },
+      {
+       "adv": 5,
+       "pod": 6
+      },
+      {
+       "adv": 10,
+       "pod": 6
+      },
+      {
+       "adv": 12,
+       "pod": 6
+      },
+      {
+       "adv": 18,
+       "pod": 6
+      },
+      {
+       "adv": 0,
+       "pod": 7
+      },
+      {
+       "adv": 5,
+       "pod": 7
+      },
+      {
+       "adv": 12,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 8
+      },
+      {
+       "adv": 16,
+       "pod": 8
+      },
+      {
+       "adv": 18,
+       "pod": 8
+      },
+      {
+       "adv": 4,
+       "pod": 9
+      },
+      {
+       "adv": 8,
+       "pod": 9
+      },
+      {
+       "adv": 14,
+       "pod": 9
+      },
+      {
+       "adv": 3,
+       "pod": 10
+      },
+      {
+       "adv": 9,
+       "pod": 10
+      },
+      {
+       "adv": 11,
+       "pod": 10
+      },
+      {
+       "adv": 17,
+       "pod": 10
+      },
+      {
+       "adv": 2,
+       "pod": 11
+      },
+      {
+       "adv": 3,
+       "pod": 11
+      },
+      {
+       "adv": 7,
+       "pod": 11
+      },
+      {
+       "adv": 8,
+       "pod": 11
+      }
+     ],
+     "gross": 371.92,
+     "makegood": 5.42,
+     "net": 366.51,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.199
+    }
+   }
+  },
+  {
+   "name": "Blowout",
+   "blurb": "One team runs away with it: viewers leave in the 2nd half and one advertiser cancels.",
+   "margins": [
+    7.0,
+    17.0,
+    27.0,
+    31.0
+   ],
+   "overtime": false,
+   "pods": [
+    {
+     "quarter": 0,
+     "audience": 120.33,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 115.29,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 124.65,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 128.37,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 129.52,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 117.6,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 111.05,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 109.02,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 108.4,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 94.77,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 94.74,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 94.88,
+     "capacity": 120
+    }
+   ],
+   "advertisers": [
+    {
+     "id": 0,
+     "category": "streaming",
+     "length": 30,
+     "price": 9.33,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 1,
+     "category": "soda",
+     "length": 30,
+     "price": 7.02,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 2,
+     "category": "snacks",
+     "length": 30,
+     "price": 7.91,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 3,
+     "category": "soda",
+     "length": 30,
+     "price": 8.51,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 4,
+     "category": "telecom",
+     "length": 60,
+     "price": 17.73,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 5,
+     "category": "auto",
+     "length": 30,
+     "price": 8.84,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 6,
+     "category": "auto",
+     "length": 60,
+     "price": 16.8,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 5
+    },
+    {
+     "id": 7,
+     "category": "streaming",
+     "length": 30,
+     "price": 8.49,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 8,
+     "category": "auto",
+     "length": 30,
+     "price": 9.08,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 9,
+     "category": "auto",
+     "length": 30,
+     "price": 9.49,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 10,
+     "category": "soda",
+     "length": 30,
+     "price": 8.53,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 11,
+     "category": "streaming",
+     "length": 30,
+     "price": 7.27,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 12,
+     "category": "insurance",
+     "length": 30,
+     "price": 8.08,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 13,
+     "category": "auto",
+     "length": 30,
+     "price": 7.97,
+     "n_spots": 1,
+     "guaranteed": true,
+     "guarantee": 113.2,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 14,
+     "category": "snacks",
+     "length": 30,
+     "price": 9.94,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 15,
+     "category": "auto",
+     "length": 30,
+     "price": 9.03,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 16,
+     "category": "auto",
+     "length": 30,
+     "price": 8.21,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 17,
+     "category": "telecom",
+     "length": 30,
+     "price": 9.02,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 18,
+     "category": "snacks",
+     "length": 30,
+     "price": 9.61,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 6,
+     "last_pod": 11
+    },
+    {
+     "id": 19,
+     "category": "auto",
+     "length": 30,
+     "price": 11.32,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 6,
+     "last_pod": 11
+    }
+   ],
+   "plans": {
+    "greedy": {
+     "spots": [
+      {
+       "adv": 0,
+       "pod": 0
+      },
+      {
+       "adv": 4,
+       "pod": 0
+      },
+      {
+       "adv": 8,
+       "pod": 0
+      },
+      {
+       "adv": 7,
+       "pod": 1
+      },
+      {
+       "adv": 8,
+       "pod": 1
+      },
+      {
+       "adv": 10,
+       "pod": 1
+      },
+      {
+       "adv": 12,
+       "pod": 1
+      },
+      {
+       "adv": 0,
+       "pod": 2
+      },
+      {
+       "adv": 3,
+       "pod": 2
+      },
+      {
+       "adv": 9,
+       "pod": 2
+      },
+      {
+       "adv": 12,
+       "pod": 2
+      },
+      {
+       "adv": 3,
+       "pod": 3
+      },
+      {
+       "adv": 9,
+       "pod": 3
+      },
+      {
+       "adv": 14,
+       "pod": 3
+      },
+      {
+       "adv": 17,
+       "pod": 3
+      },
+      {
+       "adv": 3,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 4
+      },
+      {
+       "adv": 14,
+       "pod": 4
+      },
+      {
+       "adv": 17,
+       "pod": 4
+      },
+      {
+       "adv": 0,
+       "pod": 5
+      },
+      {
+       "adv": 4,
+       "pod": 5
+      },
+      {
+       "adv": 8,
+       "pod": 5
+      },
+      {
+       "adv": 5,
+       "pod": 6
+      },
+      {
+       "adv": 7,
+       "pod": 6
+      },
+      {
+       "adv": 10,
+       "pod": 6
+      },
+      {
+       "adv": 18,
+       "pod": 6
+      },
+      {
+       "adv": 5,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 7
+      },
+      {
+       "adv": 12,
+       "pod": 7
+      },
+      {
+       "adv": 18,
+       "pod": 7
+      },
+      {
+       "adv": 1,
+       "pod": 8
+      },
+      {
+       "adv": 2,
+       "pod": 8
+      },
+      {
+       "adv": 11,
+       "pod": 8
+      },
+      {
+       "adv": 16,
+       "pod": 8
+      },
+      {
+       "adv": 11,
+       "pod": 9
+      },
+      {
+       "adv": 13,
+       "pod": 9
+      },
+      {
+       "adv": 19,
+       "pod": 10
+      },
+      {
+       "adv": 11,
+       "pod": 11
+      },
+      {
+       "adv": 16,
+       "pod": 11
+      }
+     ],
+     "gross": 358.73,
+     "makegood": 3.46,
+     "net": 355.27,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.292
+    },
+    "cpsat": {
+     "spots": [
+      {
+       "adv": 3,
+       "pod": 0
+      },
+      {
+       "adv": 6,
+       "pod": 0
+      },
+      {
+       "adv": 11,
+       "pod": 0
+      },
+      {
+       "adv": 0,
+       "pod": 1
+      },
+      {
+       "adv": 8,
+       "pod": 1
+      },
+      {
+       "adv": 17,
+       "pod": 1
+      },
+      {
+       "adv": 0,
+       "pod": 2
+      },
+      {
+       "adv": 8,
+       "pod": 2
+      },
+      {
+       "adv": 14,
+       "pod": 2
+      },
+      {
+       "adv": 17,
+       "pod": 2
+      },
+      {
+       "adv": 0,
+       "pod": 3
+      },
+      {
+       "adv": 3,
+       "pod": 3
+      },
+      {
+       "adv": 8,
+       "pod": 3
+      },
+      {
+       "adv": 2,
+       "pod": 4
+      },
+      {
+       "adv": 6,
+       "pod": 4
+      },
+      {
+       "adv": 11,
+       "pod": 4
+      },
+      {
+       "adv": 14,
+       "pod": 5
+      },
+      {
+       "adv": 15,
+       "pod": 5
+      },
+      {
+       "adv": 3,
+       "pod": 6
+      },
+      {
+       "adv": 7,
+       "pod": 6
+      },
+      {
+       "adv": 9,
+       "pod": 6
+      },
+      {
+       "adv": 12,
+       "pod": 6
+      },
+      {
+       "adv": 9,
+       "pod": 7
+      },
+      {
+       "adv": 11,
+       "pod": 7
+      },
+      {
+       "adv": 12,
+       "pod": 7
+      },
+      {
+       "adv": 18,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 8
+      },
+      {
+       "adv": 12,
+       "pod": 8
+      },
+      {
+       "adv": 15,
+       "pod": 8
+      },
+      {
+       "adv": 18,
+       "pod": 8
+      },
+      {
+       "adv": 7,
+       "pod": 9
+      },
+      {
+       "adv": 9,
+       "pod": 9
+      },
+      {
+       "adv": 10,
+       "pod": 9
+      },
+      {
+       "adv": 4,
+       "pod": 10
+      },
+      {
+       "adv": 10,
+       "pod": 10
+      },
+      {
+       "adv": 19,
+       "pod": 10
+      },
+      {
+       "adv": 1,
+       "pod": 11
+      },
+      {
+       "adv": 4,
+       "pod": 11
+      },
+      {
+       "adv": 19,
+       "pod": 11
+      }
+     ],
+     "gross": 379.64,
+     "makegood": 44.13,
+     "net": 335.51,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 3.073
+    },
+    "optimum": {
+     "spots": [
+      {
+       "adv": 3,
+       "pod": 0
+      },
+      {
+       "adv": 7,
+       "pod": 0
+      },
+      {
+       "adv": 9,
+       "pod": 0
+      },
+      {
+       "adv": 17,
+       "pod": 0
+      },
+      {
+       "adv": 0,
+       "pod": 1
+      },
+      {
+       "adv": 6,
+       "pod": 1
+      },
+      {
+       "adv": 7,
+       "pod": 2
+      },
+      {
+       "adv": 9,
+       "pod": 2
+      },
+      {
+       "adv": 1,
+       "pod": 3
+      },
+      {
+       "adv": 5,
+       "pod": 3
+      },
+      {
+       "adv": 11,
+       "pod": 3
+      },
+      {
+       "adv": 14,
+       "pod": 3
+      },
+      {
+       "adv": 4,
+       "pod": 4
+      },
+      {
+       "adv": 8,
+       "pod": 4
+      },
+      {
+       "adv": 14,
+       "pod": 4
+      },
+      {
+       "adv": 3,
+       "pod": 5
+      },
+      {
+       "adv": 6,
+       "pod": 5
+      },
+      {
+       "adv": 7,
+       "pod": 5
+      },
+      {
+       "adv": 3,
+       "pod": 6
+      },
+      {
+       "adv": 8,
+       "pod": 6
+      },
+      {
+       "adv": 11,
+       "pod": 6
+      },
+      {
+       "adv": 18,
+       "pod": 6
+      },
+      {
+       "adv": 12,
+       "pod": 7
+      },
+      {
+       "adv": 16,
+       "pod": 7
+      },
+      {
+       "adv": 17,
+       "pod": 7
+      },
+      {
+       "adv": 2,
+       "pod": 8
+      },
+      {
+       "adv": 10,
+       "pod": 8
+      },
+      {
+       "adv": 11,
+       "pod": 8
+      },
+      {
+       "adv": 16,
+       "pod": 8
+      },
+      {
+       "adv": 5,
+       "pod": 9
+      },
+      {
+       "adv": 12,
+       "pod": 9
+      },
+      {
+       "adv": 18,
+       "pod": 9
+      },
+      {
+       "adv": 0,
+       "pod": 10
+      },
+      {
+       "adv": 4,
+       "pod": 10
+      },
+      {
+       "adv": 9,
+       "pod": 10
+      },
+      {
+       "adv": 0,
+       "pod": 11
+      },
+      {
+       "adv": 8,
+       "pod": 11
+      },
+      {
+       "adv": 10,
+       "pod": 11
+      },
+      {
+       "adv": 12,
+       "pod": 11
+      }
+     ],
+     "gross": 373.03,
+     "makegood": 9.19,
+     "net": 363.84,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 1.066
+    }
+   }
+  },
+  {
+   "name": "Found by search",
+   "blurb": "The believable game GA search found where greedy placement loses the most.",
+   "margins": [
+    13.0,
+    20.0,
+    22.9,
+    11.8
+   ],
+   "overtime": false,
+   "pods": [
+    {
+     "quarter": 0,
+     "audience": 112.76,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 127.09,
+     "capacity": 120
+    },
+    {
+     "quarter": 0,
+     "audience": 128.41,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 124.18,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 129.13,
+     "capacity": 120
+    },
+    {
+     "quarter": 1,
+     "audience": 123.66,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 120.52,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 121.06,
+     "capacity": 120
+    },
+    {
+     "quarter": 2,
+     "audience": 124.77,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 140.58,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 128.93,
+     "capacity": 120
+    },
+    {
+     "quarter": 3,
+     "audience": 122.27,
+     "capacity": 120
+    }
+   ],
+   "advertisers": [
+    {
+     "id": 0,
+     "category": "streaming",
+     "length": 30,
+     "price": 9.33,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 1,
+     "category": "soda",
+     "length": 30,
+     "price": 7.02,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 2,
+     "category": "snacks",
+     "length": 30,
+     "price": 7.91,
+     "n_spots": 1,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 3,
+     "category": "soda",
+     "length": 30,
+     "price": 8.51,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 4,
+     "category": "telecom",
+     "length": 60,
+     "price": 17.73,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 5,
+     "category": "auto",
+     "length": 30,
+     "price": 8.84,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 6,
+     "category": "auto",
+     "length": 60,
+     "price": 16.8,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 7,
+     "category": "streaming",
+     "length": 30,
+     "price": 8.49,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 8,
+     "category": "auto",
+     "length": 30,
+     "price": 9.08,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 9,
+     "category": "auto",
+     "length": 30,
+     "price": 9.49,
+     "n_spots": 3,
+     "guaranteed": true,
+     "guarantee": 339.5,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 10,
+     "category": "soda",
+     "length": 30,
+     "price": 8.53,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 11,
+     "category": "streaming",
+     "length": 30,
+     "price": 7.27,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 5
+    },
+    {
+     "id": 12,
+     "category": "insurance",
+     "length": 30,
+     "price": 8.08,
+     "n_spots": 3,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 13,
+     "category": "auto",
+     "length": 30,
+     "price": 7.97,
+     "n_spots": 1,
+     "guaranteed": true,
+     "guarantee": 113.2,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 14,
+     "category": "snacks",
+     "length": 30,
+     "price": 9.94,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 15,
+     "category": "auto",
+     "length": 30,
+     "price": 9.03,
+     "n_spots": 2,
+     "guaranteed": false,
+     "guarantee": 0.0,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 16,
+     "category": "auto",
+     "length": 30,
+     "price": 8.21,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    },
+    {
+     "id": 17,
+     "category": "telecom",
+     "length": 30,
+     "price": 9.02,
+     "n_spots": 2,
+     "guaranteed": true,
+     "guarantee": 226.3,
+     "first_pod": 0,
+     "last_pod": 11
+    }
+   ],
+   "plans": {
+    "greedy": {
+     "spots": [
+      {
+       "adv": 11,
+       "pod": 0
+      },
+      {
+       "adv": 15,
+       "pod": 0
+      },
+      {
+       "adv": 0,
+       "pod": 1
+      },
+      {
+       "adv": 4,
+       "pod": 1
+      },
+      {
+       "adv": 8,
+       "pod": 1
+      },
+      {
+       "adv": 0,
+       "pod": 2
+      },
+      {
+       "adv": 4,
+       "pod": 2
+      },
+      {
+       "adv": 8,
+       "pod": 2
+      },
+      {
+       "adv": 5,
+       "pod": 3
+      },
+      {
+       "adv": 7,
+       "pod": 3
+      },
+      {
+       "adv": 10,
+       "pod": 3
+      },
+      {
+       "adv": 12,
+       "pod": 3
+      },
+      {
+       "adv": 3,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 4
+      },
+      {
+       "adv": 14,
+       "pod": 4
+      },
+      {
+       "adv": 17,
+       "pod": 4
+      },
+      {
+       "adv": 1,
+       "pod": 5
+      },
+      {
+       "adv": 2,
+       "pod": 5
+      },
+      {
+       "adv": 5,
+       "pod": 5
+      },
+      {
+       "adv": 7,
+       "pod": 5
+      },
+      {
+       "adv": 13,
+       "pod": 6
+      },
+      {
+       "adv": 16,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 8
+      },
+      {
+       "adv": 8,
+       "pod": 8
+      },
+      {
+       "adv": 10,
+       "pod": 8
+      },
+      {
+       "adv": 12,
+       "pod": 8
+      },
+      {
+       "adv": 3,
+       "pod": 9
+      },
+      {
+       "adv": 9,
+       "pod": 9
+      },
+      {
+       "adv": 14,
+       "pod": 9
+      },
+      {
+       "adv": 17,
+       "pod": 9
+      },
+      {
+       "adv": 0,
+       "pod": 10
+      },
+      {
+       "adv": 3,
+       "pod": 10
+      },
+      {
+       "adv": 9,
+       "pod": 10
+      },
+      {
+       "adv": 12,
+       "pod": 10
+      },
+      {
+       "adv": 16,
+       "pod": 11
+      }
+     ],
+     "gross": 322.66,
+     "makegood": 0.0,
+     "net": 322.66,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.0
+    },
+    "cpsat": {
+     "spots": [
+      {
+       "adv": 0,
+       "pod": 0
+      },
+      {
+       "adv": 10,
+       "pod": 0
+      },
+      {
+       "adv": 16,
+       "pod": 0
+      },
+      {
+       "adv": 11,
+       "pod": 1
+      },
+      {
+       "adv": 16,
+       "pod": 1
+      },
+      {
+       "adv": 9,
+       "pod": 2
+      },
+      {
+       "adv": 10,
+       "pod": 2
+      },
+      {
+       "adv": 11,
+       "pod": 2
+      },
+      {
+       "adv": 1,
+       "pod": 3
+      },
+      {
+       "adv": 5,
+       "pod": 3
+      },
+      {
+       "adv": 7,
+       "pod": 3
+      },
+      {
+       "adv": 12,
+       "pod": 3
+      },
+      {
+       "adv": 2,
+       "pod": 4
+      },
+      {
+       "adv": 3,
+       "pod": 4
+      },
+      {
+       "adv": 8,
+       "pod": 4
+      },
+      {
+       "adv": 11,
+       "pod": 4
+      },
+      {
+       "adv": 5,
+       "pod": 5
+      },
+      {
+       "adv": 7,
+       "pod": 6
+      },
+      {
+       "adv": 8,
+       "pod": 6
+      },
+      {
+       "adv": 14,
+       "pod": 6
+      },
+      {
+       "adv": 17,
+       "pod": 6
+      },
+      {
+       "adv": 0,
+       "pod": 7
+      },
+      {
+       "adv": 3,
+       "pod": 7
+      },
+      {
+       "adv": 9,
+       "pod": 7
+      },
+      {
+       "adv": 4,
+       "pod": 8
+      },
+      {
+       "adv": 6,
+       "pod": 8
+      },
+      {
+       "adv": 0,
+       "pod": 9
+      },
+      {
+       "adv": 3,
+       "pod": 9
+      },
+      {
+       "adv": 8,
+       "pod": 9
+      },
+      {
+       "adv": 12,
+       "pod": 9
+      },
+      {
+       "adv": 4,
+       "pod": 10
+      },
+      {
+       "adv": 13,
+       "pod": 10
+      },
+      {
+       "adv": 14,
+       "pod": 10
+      },
+      {
+       "adv": 7,
+       "pod": 11
+      },
+      {
+       "adv": 9,
+       "pod": 11
+      },
+      {
+       "adv": 12,
+       "pod": 11
+      },
+      {
+       "adv": 17,
+       "pod": 11
+      }
+     ],
+     "gross": 344.98,
+     "makegood": 0.0,
+     "net": 344.98,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.0
+    },
+    "optimum": {
+     "spots": [
+      {
+       "adv": 6,
+       "pod": 0
+      },
+      {
+       "adv": 12,
+       "pod": 0
+      },
+      {
+       "adv": 17,
+       "pod": 0
+      },
+      {
+       "adv": 0,
+       "pod": 1
+      },
+      {
+       "adv": 3,
+       "pod": 1
+      },
+      {
+       "adv": 13,
+       "pod": 1
+      },
+      {
+       "adv": 6,
+       "pod": 2
+      },
+      {
+       "adv": 11,
+       "pod": 2
+      },
+      {
+       "adv": 17,
+       "pod": 2
+      },
+      {
+       "adv": 3,
+       "pod": 3
+      },
+      {
+       "adv": 5,
+       "pod": 3
+      },
+      {
+       "adv": 7,
+       "pod": 3
+      },
+      {
+       "adv": 1,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 4
+      },
+      {
+       "adv": 11,
+       "pod": 4
+      },
+      {
+       "adv": 14,
+       "pod": 4
+      },
+      {
+       "adv": 9,
+       "pod": 5
+      },
+      {
+       "adv": 10,
+       "pod": 5
+      },
+      {
+       "adv": 11,
+       "pod": 5
+      },
+      {
+       "adv": 14,
+       "pod": 5
+      },
+      {
+       "adv": 3,
+       "pod": 6
+      },
+      {
+       "adv": 9,
+       "pod": 6
+      },
+      {
+       "adv": 4,
+       "pod": 7
+      },
+      {
+       "adv": 7,
+       "pod": 7
+      },
+      {
+       "adv": 8,
+       "pod": 7
+      },
+      {
+       "adv": 4,
+       "pod": 8
+      },
+      {
+       "adv": 5,
+       "pod": 8
+      },
+      {
+       "adv": 0,
+       "pod": 9
+      },
+      {
+       "adv": 16,
+       "pod": 9
+      },
+      {
+       "adv": 0,
+       "pod": 10
+      },
+      {
+       "adv": 2,
+       "pod": 10
+      },
+      {
+       "adv": 8,
+       "pod": 10
+      },
+      {
+       "adv": 12,
+       "pod": 10
+      },
+      {
+       "adv": 7,
+       "pod": 11
+      },
+      {
+       "adv": 8,
+       "pod": 11
+      },
+      {
+       "adv": 10,
+       "pod": 11
+      },
+      {
+       "adv": 12,
+       "pod": 11
+      }
+     ],
+     "gross": 353.57,
+     "makegood": 6.22,
+     "net": 347.35,
+     "excl": 0,
+     "overrun": 0,
+     "shortfall": 0.379
+    }
+   }
+  }
+ ]
+}

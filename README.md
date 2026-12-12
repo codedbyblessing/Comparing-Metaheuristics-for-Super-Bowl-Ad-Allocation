@@ -18,6 +18,8 @@ They are evaluated on hypervolume, IGD, evaluations to first (believable) failur
 | `SBSE_ad_allocation_demo.ipynb` | A shorter demo of the same pipeline. |
 | `results_superbowl_DEMO_real.pkl` | Cached results from a demo run, calibrated on real data. |
 
+[Super Bowl ad visualization](viz/demo.gif) 
+
 ## Data sources
 
 1. **Super Bowl Dataset (I–LIX)** on Kaggle, by Ronit Agarwal:

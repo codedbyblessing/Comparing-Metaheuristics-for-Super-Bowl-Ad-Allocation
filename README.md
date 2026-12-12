@@ -21,9 +21,8 @@ They are evaluated on hypervolume, IGD, evaluations to first (believable) failur
 | `results_superbowl_DEMO_real.pkl` | Cached results from a demo run, calibrated on real data. |
 
 
+https://github.com/user-attachments/assets/61a28181-0352-41f2-87a6-0365a6d26ad4
 
-
-https://github.com/user-attachments/assets/f9164701-a078-411e-8375-0b2cf73560dd
 
 
 [Super Bowl ad visualization](viz/demo.gif) 

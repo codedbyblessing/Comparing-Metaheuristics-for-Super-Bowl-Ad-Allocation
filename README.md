@@ -1,6 +1,8 @@
 # Comparing-Metaheuristics-for-Super-Bowl-Ad-Allocation
 
-This project applies search-based software engineering (SBSE) to the allocation of Super Bowl advertising. Metaheuristic search generates believable game-day scenarios (score margins by quarter, overtime, advertiser cancellations, late bookings, audience drops) and looks for ones in which an ad allocator returns a plan that looks valid but under-delivers guaranteed audiences or leaves revenue on the table.
+Networks that air the Super Bowl currently use a manual approach  with negotiation-driven scheduling and rule-based constraints, not optimization.
+
+This project applies search-based software engineering (SBSE) to the allocation of Super Bowl advertising. Metaheuristic search generates believable game-day scenarios (score margins by quarter, overtime, advertiser cancellations, late bookings, audience drops) and looks for ones in which an ad allocator returns a plan that looks valid (realistic) but under-delivers guaranteed audiences or leaves revenue on the table.
 
 Three search algorithms are compared on the same evaluation budget:
 
@@ -29,7 +31,6 @@ They are evaluated on hypervolume, IGD, evaluations to first (believable) failur
 2. **nflfastR**, from the nflverse project:
    <https://github.com/nflverse/nflfastR/>
 
-   
    nflfastR is an R package of functions to efficiently scrape NFL play-by-play data. It expands on nflscrapR and holds play-by-play data back to 1999, including drive and series information and its own models for Expected Points, Win Probability, Completion Probability and Expected Yards After the Catch. Its README recommends getting the data from the [nflverse-data play-by-play release](https://github.com/nflverse/nflverse-data/releases/tag/pbp) or with the `nflreadr` package rather than scraping. Those files cover complete seasons, both regular season and postseason, and are updated nightly during the season. This project loads that data in Python (`nflreadpy`, or the older `nfl_data_py`) and takes the end-of-quarter score margins of postseason games and the overtime rate to build the realism prior.
 
    The nflfastR README credits the original [nflscrapR](https://github.com/maksimhorowitz/nflscrapR) team (Maksim Horowitz, Ronald Yurko and Samuel Ventura) and Nick Shoemaker for [JSON play-by-play back to 1999](https://github.com/CroppedClamp/nfl_pbps). 

@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+pymoo==0.6.2
+ortools==9.15.6755
+nflreadpy==0.1.5
+pyarrow==26.0.1
+jupyter
